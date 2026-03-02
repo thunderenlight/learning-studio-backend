@@ -8,12 +8,20 @@
     "deploy": "wrangler deploy",
     "test": "wrangler dev --test-scheduled"
   },
-  "keywords": ["cloudflare", "workers", "ai", "learning"],
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "learning"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240117.0",
     "typescript": "^5.3.3",
     "wrangler": "^3.22.1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.98.0"
   }
 }

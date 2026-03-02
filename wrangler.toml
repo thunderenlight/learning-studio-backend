@@ -9,3 +9,6 @@ ENVIRONMENT = "development"
 binding = "PROJECTS_KV"
 id = "03d8bcd488704ce2a2e149b39dbfc59c"
 preview_id = "095254c5443449af8ec03bf67fe46c3d"
+
+[ai]
+binding = "AI"

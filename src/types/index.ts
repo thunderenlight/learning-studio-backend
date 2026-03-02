@@ -1,5 +1,14 @@
 // src/types/index.ts
 
+export interface Env {
+  PROJECTS_KV: KVNamespace;
+  AI: Ai;
+  SUPABASE_URL: string;
+  SUPABASE_SERVICE_ROLE_KEY: string;
+  SUPABASE_ANON_KEY: string;  
+  
+}
+
 export interface ProjectRequest {
   userId: string;
   title: string;
